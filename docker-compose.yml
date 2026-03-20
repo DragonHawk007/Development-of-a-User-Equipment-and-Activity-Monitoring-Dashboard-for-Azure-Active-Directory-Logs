@@ -1,0 +1,31 @@
+
+services:
+  # 1. Backend Service
+  backend:
+    build: ./backend
+    container_name: log-dashboard-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    shm_size: '1gb'
+    env_file:
+      - .env
+    environment:
+      - ELASTIC_USERNAME=${ELASTIC_USERNAME}
+      - ELASTIC_PASSWORD=${ELASTIC_PASSWORD}
+      - ELASTIC_HOST=${ELASTIC_HOST}
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # เผื่อกรณีต้องคุยกับ Host
+
+  # 2. Frontend Service
+  frontend:
+    build: ./frontend
+    container_name: log-dashboard-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend

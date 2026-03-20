@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+pandas
+user-agents
+elasticsearch==8.19.2
+python-dotenv
+requests
+geoip2
+beautifulsoup4
+httpx
+playwright
