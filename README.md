@@ -1,0 +1,3 @@
+อัปโหลดเพียงคอมมิทเดียว เนื่องจากเป็นโปรเจคสหกิจศึกษา ซึ่งระหว่างการพัฒนามีการเชื่อมต่อกับฐานข้อมูลจริงของบริษัท ที่เป็น MSSP และมีข้อมูลของลูกค้าอยู่ด้วย จึงจำเป็นต้องปกปิด Repository ที่เเสดงการพัฒนา เพื่อปกป้องข้อมูลที่เป็นความลับ และไม่สามารถเปิดเผย Process การพัฒนาได้
+
+Only a single commit was uploaded because this project was carried out as part of a cooperative education program. During development, the system was connected to the company’s actual database. As the company operates as a Managed Security Services Provider (MSSP), the database contains customer information. Therefore, the development repository must be kept private to protect confidential data, and the development process cannot be disclosed.
